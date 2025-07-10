@@ -12,6 +12,7 @@ Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D sup
 
 <h1 align="center">Table of Contents</h1>
 
+<div align="center">
 * Getting Started
   * Installation and Setup
   * Your First Project
@@ -45,7 +46,7 @@ Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D sup
     * Adding your own Node Preset
     * Adding your own Component
   * [more api information to be added]
-
+</div>
 
 ## Community and Support
 This is an early build of the engine, problems are expected and bug reports are appreciated.
