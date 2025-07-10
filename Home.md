@@ -17,12 +17,12 @@ Table of Contents
   * Installation and Setup
   * Your First Project
 
-* **Core Concepts**
-  * Projects and Settings
-  * Scenes
-  * Nodes and Components
-    * Component Registry
-    * Node Registry
+* [**Core Concepts**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts)
+  * [Projects and Settings](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#projects-and-settings)
+  * [Scenes](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#scenes)
+  * [Nodes and Components](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#nodes-and-components)
+    * [Component Registry](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#component-registry)
+    * [Node Registry](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#node-registry)
 
 * **Scripting Guide**
   * Python API
