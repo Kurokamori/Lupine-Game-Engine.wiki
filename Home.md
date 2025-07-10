@@ -10,36 +10,35 @@ Whether you're a long time game developer or have never written a line of code, 
 ## What is Lupine Engine?
 Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D support, a strong and extensible node/component system for building your scene in a clear and clean system, and a wide variety of tools to help prototype and develop quickly and efficiently.
 
-<h1 align="center">Table of Contents</h1>
+Table of Contents
 
-<div align="center">
 
-* Getting Started
+* **Getting Started**
   * Installation and Setup
   * Your First Project
 
-* Core Concepts
+* **Core Concepts**
   * Projects and Settings
   * Scenes
   * Nodes and Components
     * Component Registry
     * Node Registry
 
-* Scripting Guide
+* **Scripting Guide**
   * Python API
   * Lua API
   * C++ API
 
-* Editor & Tools
+* **Editor & Tools**
   * Editor Widgets
   * Tool Overview
     * [insert each tool here]
 
-* Tutorials
+* **Tutorials**
   * Building a Simple 2D Platformer
   * Building a Simple 3D Platformer
 
-* Contribution
+* **Contribution**
   * Contribution Guidelines
   * Joining the Community
   * Project Namespace
@@ -48,7 +47,7 @@ Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D sup
     * Adding your own Component
   * [more api information to be added]
 
-</div>
+
 
 ## Community and Support
 This is an early build of the engine, problems are expected and bug reports are appreciated.
