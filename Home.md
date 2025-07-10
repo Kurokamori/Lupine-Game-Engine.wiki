@@ -13,7 +13,7 @@ Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D sup
 Table of Contents
 
 
-* **Getting Started**
+* [**Getting Started**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started)
   * Installation and Setup
   * Your First Project
 
