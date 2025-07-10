@@ -52,8 +52,9 @@ Table of Contents
 ## Community and Support
 This is an early build of the engine, problems are expected and bug reports are appreciated.
 </br>
-### Getting Connected
+
 <div align="center">
+<h3> Getting Connected </h3>
 <img width="630" height="300" alt="image" src="https://github.com/Kurokamori/Lupine-Game-Engine/blob/main/join-discord.png" />
 </div>
 
