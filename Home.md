@@ -1,9 +1,61 @@
-# Welcome to the Lupine Engine Game Engine Wiki
+<h1 align="center">Welcome to the Lupine Engine Game Engine Wiki
+<p>
 Welcome to the all in one documentation for Lupine Game Engine. </br>
 This wiki, like the engine itself is still very under construction so please be patient as it is slowly updated and expanded. </br>
+</p>
 
 ## Who is Lupine Engine For?
 Whether you're a long time game developer or have never written a line of code, Lupine Engine is the engine for you. With an (indevelopment) visual scripting language that will allow you to abstract programming into digestable coding chuncks as well as support for direct scripting in Python and Lua and even writing your own direct code chunks in C++ there's a place for everyone and no built in upper limit for how far you can take your development.
 
 ## What is Lupine Engine?
 Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D support, a strong and extensible node/component system for building your scene in a clear and clean system, and a wide variety of tools to help prototype and develop quickly and efficiently.
+
+<h1 align="center">Table of Contents</h1>
+
+* Getting Started
+  * Installation and Setup
+  * Your First Project
+
+* Core Concepts
+  * Projects and Settings
+  * Scenes
+  * Nodes and Components
+    * Component Registry
+    * Node Registry
+
+* Scripting Guide
+  * Python API
+  * Lua API
+  * C++ API
+
+* Editor & Tools
+  * Editor Widgets
+  * Tool Overview
+    * [insert each tool here]
+
+* Tutorials
+  * Building a Simple 2D Platformer
+  * Building a Simple 3D Platformer
+
+* Contribution
+  * Contribution Guidelines
+  * Joining the Community
+  * Project Namespace
+  * Project Node and Component Classes
+    * Adding your own Node Preset
+    * Adding your own Component
+  * [more api information to be added]
+
+## Community and Support
+This is an early build of the engine, problems are expected and bug reports are appreciated.
+</br>
+### Getting Connected
+- *Discord* : [Discord Link]
+Join in to talk to the dev(s) and other community members</br>
+- *Itch.io* : [Itch Link] 
+Leave Comments and Show Support </br>
+- *Github*
+Fork, report bugs, and ask questions/prepose ideas.
+
+</br> </br>
+Ready to dive in? Hop over to [Getting Started] and let's bring your game ideas to life with Lupine Game Engine!
