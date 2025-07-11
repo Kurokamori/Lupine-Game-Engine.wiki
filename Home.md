@@ -14,7 +14,8 @@ Table of Contents
 
 
 * [**Getting Started**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started)
-  * Installation and Setup
+  * Installation
+  * Building from Source
   * Your First Project
 
 * [**Core Concepts**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts)
