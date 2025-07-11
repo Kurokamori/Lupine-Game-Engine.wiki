@@ -25,15 +25,19 @@ Table of Contents
     * [Component Registry](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#component-registry)
     * [Node Registry](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#node-registry)
 
-* **Scripting Guide**
-  * Python API
-  * Lua API
-  * C++ API
+* [**Scripting Guide**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Scripting-Guide)
+  * [Python API](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Scripting-Guide#Python-API)
+  * [Lua API](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Scripting-Guide#Lua-API)
+  * [C++ API](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Scripting-Guide#C-API)
 
-* **Editor & Tools**
-  * Editor Widgets
-  * Tool Overview
-    * [insert each tool here]
+* [**Editor & Tools**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools)
+  * [Editor Widgets](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#editor-widgets)
+  * [Tool Overview](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#Tool-Overview)
+    * [Animators](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#animators)
+      *[Tween Animator](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#tween-animator)
+      *[Sprite Sheet Animator](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#sprite-sheet-animator)
+      *[State Animator](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Editor-&-Tools#state-animator)
+    *
 
 * **Tutorials**
   * Building a Simple 2D Platformer
