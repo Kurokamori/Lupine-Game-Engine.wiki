@@ -1,11 +1,11 @@
 <h1 align="center">Welcome to the Lupine Engine Game Engine Wiki
 <p>
-Welcome to the all in one documentation for Lupine Game Engine. </br>
-This wiki, like the engine itself is still very under construction so please be patient as it is slowly updated and expanded. </br>
+Welcome to the all-in-one documentation for Lupine Game Engine. </br>
+This wiki, like the engine itself, is still very under construction, so please be patient as it is slowly updated and expanded. </br>
 </p>
 
 ## Who is Lupine Engine For?
-Whether you're a long time game developer or have never written a line of code, Lupine Engine is the engine for you. With an (indevelopment) visual scripting language that will allow you to abstract programming into digestable coding chuncks as well as support for direct scripting in Python and Lua and even writing your own direct code chunks in C++ there's a place for everyone and no built in upper limit for how far you can take your development.
+Whether you're a long-time game developer or have never written a line of code, Lupine Engine is the engine for you. With an (indevelopment) visual scripting language that will allow you to abstract programming into digestable coding chunks as well as support for direct scripting in Python and Lua and even writing your own direct code chunks in C++ there's a place for everyone and no built in upper limit for how far you can take your development.
 
 ## What is Lupine Engine?
 Lupine Engine is a code-first tool-powered game engine with robust 2D and 3D support, a strong and extensible node/component system for building your scene in a clear and clean system, and a wide variety of tools to help prototype and develop quickly and efficiently.
@@ -14,9 +14,9 @@ Table of Contents
 
 
 * [**Getting Started**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started)
-  * Installation
-  * Building from Source
-  * Your First Project
+  * [Installation](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started#Installation)
+  * [Building from Source](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started#Buidling-From-Source)
+  * [Getting Started in the Editor](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Getting-Started#Getting-Started-In-The-Editor)
 
 * [**Core Concepts**](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts)
   * [Projects and Settings](https://github.com/Kurokamori/Lupine-Game-Engine/wiki/Core-Concepts#projects-and-settings)
